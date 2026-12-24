@@ -1,0 +1,864 @@
+/* The fields in the editor, and the preview of what they change. */
+.openplug-seo-fields details {
+	border-top: 1px solid #e2e4e7;
+}
+
+.openplug-seo-fields summary {
+	padding: 12px 0;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.openplug-seo-preview {
+	margin: 12px 0;
+}
+
+.openplug-seo-devices .button[aria-pressed="true"] {
+	border-color: #1e1e1e;
+	background: #1e1e1e;
+	color: #fff;
+}
+
+/* Search results and social networks have their own colors, also when the dashboard has others. */
+.openplug-seo-result,
+.openplug-seo-card {
+	box-sizing: border-box;
+	max-width: 632px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+	color: #4d5156;
+	font: 14px/1.57 Arial, sans-serif;
+	overflow-wrap: anywhere;
+}
+
+.openplug-seo-result {
+	padding: 15px;
+	border-radius: 4px;
+}
+
+.openplug-seo-result[data-device="phone"] {
+	max-width: 392px;
+}
+
+.openplug-seo-site {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	margin-bottom: 4px;
+	color: #202124;
+}
+
+.openplug-seo-site > img,
+.openplug-seo-site > .dashicons {
+	flex: none;
+	width: 26px;
+	height: 26px;
+	font-size: 26px;
+	border-radius: 50%;
+}
+
+.openplug-seo-site > span:last-child {
+	min-width: 0;
+}
+
+.openplug-seo-preview [data-part] {
+	display: block;
+}
+
+.openplug-seo-preview [data-part="address"] {
+	overflow: hidden;
+	color: #4d5156;
+	font-size: 12px;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.openplug-seo-result [data-part="title"] {
+	overflow: hidden;
+	color: #1a0dab;
+	font-size: 20px;
+	font-weight: 400;
+	line-height: 1.3;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+}
+
+.openplug-seo-result [data-part="description"],
+.openplug-seo-result[data-device="phone"] [data-part="title"],
+.openplug-seo-card [data-part="title"],
+.openplug-seo-card [data-part="description"] {
+	display: -webkit-box;
+	overflow: hidden;
+	white-space: normal;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+}
+
+.openplug-seo-result[data-device="phone"] [data-part="description"] {
+	-webkit-line-clamp: 3;
+}
+
+.openplug-seo-card {
+	max-width: 500px;
+}
+
+.openplug-seo-card img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 1200 / 630;
+	object-fit: cover;
+}
+
+.openplug-seo-card img[hidden] {
+	display: none;
+}
+
+.openplug-seo-card > div {
+	padding: 10px 12px;
+	background: #f0f2f5;
+}
+
+.openplug-seo-card [data-part="host"] {
+	font-size: 12px;
+}
+
+.openplug-seo-card [data-part="title"] {
+	color: #050505;
+	font-size: 16px;
+	line-height: 1.3;
+}
+
+.openplug-seo-choose.button {
+	margin-top: 8px;
+}
+
+/* In the panel of the block editor the room is little. */
+.openplug-seo-panel .openplug-seo-result {
+	padding: 12px;
+}
+
+.openplug-seo-panel .openplug-seo-result [data-part="title"] {
+	font-size: 18px;
+}
+
+.openplug-seo-panel .components-base-control:not(:last-child) {
+	margin-bottom: 16px;
+}
+
+.openplug-seo-panel .openplug-seo-all {
+	justify-content: center;
+	width: 100%;
+	margin-top: 16px;
+}
+
+/* What can be better on the page */
+.openplug-seo-look {
+	margin: 12px 0 16px;
+	padding: 0;
+	list-style: none;
+}
+
+.openplug-seo-look li {
+	position: relative;
+	margin: 0;
+	padding: 4px 0 4px 16px;
+	font-size: 13px;
+	line-height: 1.4;
+}
+
+.openplug-seo-look li::before {
+	content: "";
+	position: absolute;
+	top: 9px;
+	left: 0;
+	width: 8px;
+	height: 8px;
+	border-radius: 999px;
+	background: #dba617;
+}
+
+.openplug-seo-look .is-good::before {
+	background: #00a32a;
+}
+
+.openplug-seo-look .is-off::before {
+	background: #8c8f94;
+}
+
+.openplug-seo-look li {
+	display: flex;
+	gap: 8px;
+	justify-content: space-between;
+}
+
+.openplug-seo-gain {
+	flex: none;
+	color: #50575e;
+	font-variant-numeric: tabular-nums;
+}
+
+/* The score, with a bar as long as it is */
+.openplug-seo-score {
+	margin: 16px 0;
+}
+
+.openplug-seo-score > p:first-child {
+	display: flex;
+	gap: 8px;
+	align-items: baseline;
+	margin: 0;
+	font-size: 13px;
+}
+
+.openplug-seo-score strong {
+	font-size: 20px;
+	font-weight: 600;
+	line-height: 1.2;
+	font-variant-numeric: tabular-nums;
+}
+
+.openplug-seo-bar {
+	height: 4px;
+	margin: 8px 0;
+	border-radius: 999px;
+	background: #e2e4e7;
+}
+
+.openplug-seo-bar span {
+	display: block;
+	height: 100%;
+	border-radius: 999px;
+	background: #00a32a;
+	transition: width 200ms ease-out;
+}
+
+.openplug-seo-score.is-fair .openplug-seo-bar span {
+	background: #dba617;
+}
+
+.openplug-seo-score.is-poor .openplug-seo-bar span {
+	background: #d63638;
+}
+
+.openplug-seo-small {
+	margin: 0;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.openplug-seo-ideas {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: -8px 0 16px;
+}
+
+.openplug-seo-ideas .components-button {
+	max-width: 100%;
+	height: auto;
+	min-height: 24px;
+	white-space: normal;
+	text-align: start;
+}
+
+.openplug-seo-graded {
+	max-width: 632px;
+}
+
+/* The connection with Google */
+.openplug-seo-steps {
+	margin: 0 0 16px 16px;
+}
+
+.openplug-seo-steps > li {
+	max-width: 75ch;
+	margin: 0 0 12px;
+	padding-left: 4px;
+}
+
+.openplug-seo-typed summary {
+	padding: 4px 0;
+	font-size: 13px;
+	cursor: pointer;
+}
+
+.openplug .openplug-seo-typed li {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+	gap: 4px 16px;
+	padding: 4px 0;
+	border: 0;
+	font-size: 13px;
+}
+
+.openplug-seo-typed span:last-child {
+	color: #50575e;
+}
+
+/* The score in a list */
+.openplug-seo-grade {
+	display: inline-block;
+	min-width: 24px;
+	padding: 0 4px;
+	border-radius: 4px;
+	background: #edfaef;
+	color: #005c12;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 20px;
+	text-align: center;
+	font-variant-numeric: tabular-nums;
+}
+
+.openplug-seo-grade.is-fair {
+	background: #fcf9e8;
+	color: #6e4e00;
+}
+
+.openplug-seo-grade.is-poor {
+	background: #fcf0f1;
+	color: #b32d2e;
+}
+
+/* List of pages */
+.openplug .openplug-seo-lead {
+	max-width: 75ch;
+	margin: 0 0 16px;
+	color: #50575e;
+}
+
+.openplug-filters > .openplug-ai-bar {
+	flex: 0 1 auto;
+}
+
+.openplug-seo-texts .column-name {
+	width: 20%;
+}
+
+.openplug-seo-texts .column-words {
+	width: 18%;
+}
+
+.openplug-seo-texts .column-title {
+	width: 28%;
+}
+
+.openplug-seo-about-page {
+	display: block;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.openplug .openplug-seo-texts textarea {
+	display: block;
+	width: 100%;
+	min-height: 36px;
+	padding: 8px 12px;
+	border-color: #c3c4c7;
+	line-height: 1.4;
+	resize: none;
+	field-sizing: content;
+}
+
+.openplug .openplug-seo-texts textarea:is(:hover, :focus) {
+	border-color: #8c8f94;
+}
+
+.openplug .openplug-seo-texts [data-size="description"] {
+	min-height: 56px;
+}
+
+/* WordPress gives its buttons a display, which would win. */
+.openplug-seo-idea button[hidden],
+.openplug-seo-line + [hidden],
+.openplug-seo-window [hidden] {
+	display: none;
+}
+
+/* Titles built by clicking */
+input.openplug-seo-code {
+	display: none !important; /* On a phone the forms of WordPress show every field again. */
+}
+
+.openplug-seo-line {
+	box-sizing: border-box;
+	display: flex;
+	align-items: stretch;
+	max-width: 640px;
+	min-height: 36px;
+	border: 1px solid #8c8f94;
+	border-radius: 4px;
+	background: #fff;
+}
+
+.openplug-seo-line:has(.openplug-seo-pieces :focus) {
+	border-color: var(--wp-admin-theme-color, #3858e9);
+	box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #3858e9);
+}
+
+.openplug-seo-pieces {
+	display: flex;
+	flex: 1;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 2px;
+	min-width: 0;
+	padding: 4px 8px 4px 4px;
+	cursor: text;
+}
+
+/* A title on one line must not widen the table of the settings. */
+.form-table .openplug-seo-result {
+	width: 0;
+	min-width: min(100%, 640px);
+}
+
+.openplug .openplug-seo-pieces input[type="text"] {
+	flex: none;
+	min-width: 4px;
+	max-width: 100%;
+	min-height: 24px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	box-shadow: none;
+	outline: 0;
+	line-height: 24px;
+}
+
+.openplug .openplug-seo-pieces input[type="text"]:last-child {
+	flex: 1 0 auto;
+}
+
+.openplug-seo-piece {
+	display: inline-flex;
+	align-items: center;
+	padding-left: 8px;
+	border-radius: 4px;
+	background: color-mix(in srgb, var(--wp-admin-theme-color, #3858e9) 10%, #fff);
+	font-size: 13px;
+	line-height: 24px;
+	white-space: nowrap;
+	color: color-mix(in srgb, var(--wp-admin-theme-color, #3858e9) 80%, #000);
+}
+
+.openplug-seo-piece button {
+	width: 24px;
+	height: 24px;
+	padding: 0;
+	border: 0;
+	border-radius: 4px;
+	background: none;
+	font-size: 14px;
+	line-height: 1;
+	color: inherit;
+	opacity: 0.6;
+	cursor: pointer;
+}
+
+.openplug-seo-piece button:is(:hover, :focus-visible) {
+	outline: 0;
+	background: color-mix(in srgb, var(--wp-admin-theme-color, #3858e9) 20%, #fff);
+	opacity: 1;
+}
+
+.openplug-seo-insert > summary {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	height: 100%;
+	padding: 0 12px;
+	border-left: 1px solid #e2e4e7;
+	border-radius: 0 4px 4px 0;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.openplug-seo-insert > summary:hover {
+	background: #f6f7f7;
+	color: #1e1e1e;
+}
+
+.openplug-seo-line + .button-link {
+	margin-top: 4px;
+	font-size: 13px;
+}
+
+.form-table .openplug-seo-preview {
+	margin: 16px 0 0;
+}
+
+.openplug .form-table .openplug-seo-preview > .description {
+	margin: 0 0 4px;
+}
+
+.openplug-seo-missing {
+	box-sizing: border-box;
+	max-width: 632px;
+	margin: 12px 0 0;
+	padding: 8px 12px;
+	border-radius: 4px;
+	background: #fcf9e8;
+	color: #1e1e1e;
+	font-size: 13px;
+}
+
+.openplug-seo-missing[hidden] {
+	display: none;
+}
+
+/* The copy from another plugin */
+.openplug-seo-points summary {
+	padding: 4px 0;
+	cursor: pointer;
+}
+
+.openplug-seo-points ul {
+	margin: 0 0 8px 16px;
+	list-style: disc;
+}
+
+.openplug-seo-points a {
+	overflow-wrap: anywhere;
+}
+
+.openplug-seo-choice {
+	margin: 0 0 16px;
+	line-height: 2;
+}
+
+.openplug-seo-points {
+	margin: 0 0 16px 16px;
+	list-style: disc;
+}
+
+.openplug-seo-scroll {
+	overflow-x: auto;
+}
+
+.openplug-seo-lost td {
+	overflow-wrap: anywhere;
+}
+
+/* What is in order */
+.openplug-seo-checks {
+	margin: 0;
+}
+
+.openplug-seo-checks li {
+	display: flex;
+	gap: 8px;
+	margin: 0;
+	padding: 8px 0;
+	border-bottom: 1px solid #e2e4e7;
+}
+
+.openplug-seo-checks li > span:nth-child(2) {
+	flex: 1;
+}
+
+.openplug-seo-checks .dashicons-yes-alt {
+	color: #007017;
+}
+
+.openplug-seo-checks .dashicons-info-outline {
+	color: #787c82;
+}
+
+/* The pictures without a text: one line each */
+.openplug .openplug-seo-pictures-head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px 24px;
+}
+
+.openplug-seo-pictures-head > .openplug-ai-bar {
+	margin: 0;
+}
+
+.openplug-seo-pictures ul {
+	margin: 0;
+}
+
+.openplug .openplug-seo-picture {
+	display: grid;
+	grid-template-columns: 96px minmax(0, 1fr) minmax(0, 2fr) auto;
+	align-items: center;
+	gap: 8px 24px;
+	margin: 0;
+	padding: 16px 24px;
+	border-top: 1px solid #e2e4e7;
+}
+
+.openplug-seo-picture > img {
+	width: 96px;
+	height: 72px;
+	border-radius: 4px;
+	background: #f6f7f7;
+	object-fit: cover;
+}
+
+.openplug .openplug-seo-where {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.openplug-seo-where strong {
+	display: -webkit-box;
+	overflow: hidden;
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 2;
+	font-weight: 600;
+}
+
+.openplug-seo-where span {
+	font-size: 13px;
+	color: #50575e;
+}
+
+.openplug .openplug-seo-says input {
+	width: 100%;
+	max-width: none;
+}
+
+.openplug .openplug-seo-idea {
+	margin: 4px 0 0;
+	font-size: 13px;
+}
+
+.openplug-seo-idea .button-link {
+	max-width: 100%;
+	overflow: hidden;
+	text-decoration: none;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.openplug-seo-only {
+	white-space: nowrap;
+}
+
+.openplug-seo-picture.is-done > :is(img, .openplug-seo-where) {
+	opacity: 0.55;
+}
+
+.openplug .openplug-seo-turn {
+	justify-content: flex-end;
+	margin: 16px 0;
+}
+
+/* The column in the lists, and its window */
+.fixed .column-openplug_seo {
+	width: 13%;
+}
+
+.openplug-seo-mark {
+	display: inline-block;
+	box-sizing: border-box;
+	width: 10px;
+	height: 10px;
+	margin-right: 6px;
+	border-radius: 50%;
+	background: #007017;
+}
+
+.openplug-seo-mark.is-warning {
+	border-radius: 2px;
+	background: #b26200;
+	transform: rotate(45deg);
+}
+
+.openplug-seo-mark.is-off {
+	border: 2px solid #787c82;
+	background: none;
+}
+
+.openplug-seo-open[aria-busy] {
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+.openplug-seo-window {
+	box-sizing: border-box;
+	width: min(680px, calc(100vw - 24px));
+	max-height: calc(100vh - 24px);
+	padding: 24px;
+	border: 0;
+	border-radius: 8px;
+	box-shadow: 0 8px 40px rgb(0 0 0 / 30%);
+}
+
+.openplug-seo-window::backdrop {
+	background: rgb(0 0 0 / 50%);
+}
+
+.openplug-seo-window h2 {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.openplug-seo-window select {
+	display: block;
+	max-width: 100%;
+	margin-top: 4px;
+}
+
+.openplug-seo-window label[for] {
+	font-weight: 600;
+}
+
+.openplug-seo-wrong:not(:empty) {
+	padding: 8px 12px;
+	border-radius: 4px;
+	background: #fcf0f1;
+}
+
+.openplug-seo-note {
+	padding: 8px 12px;
+	border-radius: 4px;
+	background: #f0f6fc;
+}
+
+.openplug-seo-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin-bottom: 0;
+}
+
+@media (max-width: 782px) {
+	.openplug .openplug-seo-picture {
+		grid-template-columns: 96px minmax(0, 1fr);
+		gap: 8px 16px;
+		padding: 16px;
+	}
+
+	.openplug-seo-picture > :is(.openplug-seo-says, .openplug-seo-only, .button) {
+		grid-column: 1 / -1;
+	}
+}
+
+@media (max-width: 600px) {
+	.openplug-seo-lost thead {
+		display: none;
+	}
+
+	.openplug-seo-lost td {
+		display: block;
+	}
+
+	.openplug-seo-lost td::before {
+		content: attr(data-label);
+		display: block;
+		color: #50575e;
+		font-size: 12px;
+	}
+}
+
+/* The texts of the other languages take the place of the main ones */
+.is-translated > :is(.openplug-seo-line, .openplug-seo-line + .button-link) {
+	display: none;
+}
+
+/* What the page is about, and the links */
+.openplug-seo-about {
+	margin: 12px 0;
+}
+
+.openplug-seo-about[hidden] {
+	display: none;
+}
+
+.openplug-seo-suggested {
+	margin: 0 0 16px;
+	padding: 0 0 12px;
+	border-bottom: 1px solid #e2e4e7;
+}
+
+.openplug-seo-links {
+	margin: 0;
+}
+
+.openplug-seo-links li {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+	justify-content: space-between;
+	margin: 0;
+	padding: 12px 0;
+	border-bottom: 1px solid #e2e4e7;
+}
+
+.openplug-seo-links p {
+	margin: 4px 0;
+	overflow-wrap: anywhere;
+}
+
+.openplug-seo-links form {
+	flex: none;
+}
+
+/* What was found on the real pages */
+.openplug-seo-live {
+	border-top: 1px solid #e2e4e7;
+}
+
+.openplug-seo-live summary {
+	padding: 8px 0;
+	cursor: pointer;
+}
+
+.openplug-seo-live code {
+	overflow-wrap: anywhere;
+}
+
+.openplug-seo-suggest {
+	margin: -8px 0 16px;
+}
+
+.openplug-seo-suggest .openplug-seo-note:empty {
+	display: none;
+}
+
+/* Under a text of the list: how long it is, and the button of the AI */
+.openplug-seo-under {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0 12px;
+}
+
+.openplug .openplug-seo-under .description {
+	margin: 4px 0 0;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.openplug .openplug-seo-under .description.is-wrong {
+	color: #7a4d00;
+}
+
+.openplug-seo-under .openplug-ai-note {
+	flex-basis: 100%;
+}
+
+.openplug-seo-idea {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 4px 12px;
+}
+
+.openplug-seo-idea:empty {
+	display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.openplug-seo-bar span {
+		transition: none;
+	}
+}

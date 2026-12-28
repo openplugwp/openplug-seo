@@ -151,10 +151,9 @@ function note_site_links() {
 	$texts = wp_list_pluck(
 		get_posts(
 			array(
-				'post_type'        => array( 'wp_navigation', 'wp_template', 'wp_template_part', 'wp_block' ),
-				'post_status'      => 'publish',
-				'numberposts'      => 200,
-				'suppress_filters' => true,
+				'post_type'   => array( 'wp_navigation', 'wp_template', 'wp_template_part', 'wp_block' ),
+				'post_status' => 'publish',
+				'numberposts' => 200,
 			)
 		),
 		'post_content'

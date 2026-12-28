@@ -54,8 +54,9 @@ Without git: **Code → Download ZIP**, unzip it, rename the folder to `openplug
 - Three tables: your pages with what was found in each, the pictures without a text, and which page links to which. A fourth with the numbers of Google, only if you connect it, and the key you gave, closed with the secrets of wp-config.php. They are made from what is in WordPress, in the background, and made again when they are older than a week.
 - The texts of the pictures are written in the Media Library and in your pages, and the links you add in your pages: they stay when you delete the plugin.
 - Nothing about your visitors is read or kept.
-- It contacts no other server, unless you connect Google. To see your pages as visitors do, it opens those of your own site.
+- For its work it contacts no other server, unless you connect Google. To see your pages as visitors do, it opens those of your own site.
 - Deleting the plugin removes the rest, titles and descriptions included.
+- The copy from openplugwp.com asks our site for the list of the new versions, when WordPress looks for its own. The list is the same for everybody: the question does not say which site asks, nor which plugins it has. `add_filter( 'openplug_updates', '__return_false' );` turns it off.
 
 ## What it leaves out
 

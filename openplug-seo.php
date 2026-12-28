@@ -2,14 +2,14 @@
 /**
  * Plugin Name:       OPSeo
  * Description:       Titles, descriptions, social previews, sitemap rules and structured data for every kind of content.
- * Version:           1.0.1
+ * Version:           1.1.0
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            OpenPlugWP
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       openplug-seo
- * Update URI:        false
+ * Update URI:        https://openplugwp.com/plugins/openplug-seo/
  *
  * @package OpenPlug\Seo
  */
@@ -18,7 +18,7 @@ namespace OpenPlug\Seo;
 
 defined( 'ABSPATH' ) || exit;
 
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 const META    = '_openplug_seo_';
 
 // Between the title of a page and the name of the site.

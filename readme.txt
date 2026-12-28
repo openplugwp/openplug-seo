@@ -4,7 +4,7 @@ Tags: seo, sitemap, schema
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -103,6 +103,9 @@ Google Search Console, if you connect it in SEO, Google. Once a day the site sig
 Your AI, if you connect one to WordPress in Settings, Connectors, and press “Suggest” or the button that writes the empty ones. Then its provider receives, for a title or a description, the name and the tagline of the site, the name, the text and the categories of the page, and some titles or descriptions of other pages, not to repeat them. For a picture, the picture and the name of its page. Its terms are those you accepted when you connected it.
 
 == Changelog ==
+
+= 1.1.0 =
+* From openplugwp.com: new versions show in Dashboard, Updates, and install with a click. Each one is signed, and one that is not ours is refused.
 
 = 1.0.1 =
 * Ready for the WordPress.org directory: the actions for AI tools are offered only where WordPress knows them.
